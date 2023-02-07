@@ -69,48 +69,26 @@ Feature 1: Servers
 5-Delete a server
 -----------------------
 
-## Server
+## Servers
+- As a logged in user, I want to be able to create a server so that I can host conversations with others.
+- As a logged in user, I want to be able to edit and delete my own servers so that I can manage them.
+- As a logged in user, I want to be able to view my joined servers so that I can see which ones I'm a part of.
 
-### Create a Server
+## Channels
+- As a server admin, I want to be able to create a channel so that I can organize conversations within a server.
+- As a server admin, I want to be able to edit and delete my own channels so that I can manage them.
+- As a server member, I want to be able to view server channels so that I can see what topics are being discussed.
 
-* As a logged in user, I want to be able to post new Server.
-  * When I'm on the `/new-server` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+## Channel Messages
+- As a server member, I want to be able to send messages in a channel so that I can participate in conversations.
+- As a server member, I want to be able to view server channel messages so that I can stay up-to-date with discussions.
+- As a server admin, I want to be able to edit and delete all channel messages so that I can maintain order in the conversations.
+- As a server member, I want to be able to edit and delete my own channel message so that I can manage my contributions.
 
-### Viewing FauxTweets
-
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
-
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
-
-### Updating FauxTweets
-
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
-
-### Deleting FauxTweets
-
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
-
-
-
-
-
-
-
-
+## Memberships
+- As a logged in user, I want to be able to join a server so that I can participate in conversations with others.
+- As a server member, I want to be able to view all server members so that I can see who I'm conversing with.
+- As a server admin, I want to be able to edit member roles and delete members so that I can manage the server.
+- As a server member, I want to be able to leave the server (delete membership) so that I can remove myself from the conversation.
 
 
