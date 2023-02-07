@@ -1,22 +1,3 @@
-Feature Review
-
-Feature 0: Users
-
-1-Authentication/Authorization
-2-Create a new user
-3-Log in
-4-Sign out
-
-Feature 2: Channels
-
-1-Create a Channel
-2-Read - Get all channels by server id
-3-Read - Get channel by id
-4-Update a channel
-5-Delete a channel
-
-----------------------------------------
-
 # User Stories
 
 ## Users
@@ -64,9 +45,14 @@ Feature 2: Channels
 
 ### Create a Server
 * As a logged in user, I want to be able to create a server so that I can host conversations with others.
+  * I would like to be able to enter server details on a clearly laid out form.
+    * I would like the website to take me to the server upon completion of the form.
 
 ### Edit and Delete a Server
 * As a Server Admin, I want to be able to edit and delete my own servers so that I can manage them.
+  * I would like to be able to edit server details on a clearly laid out form.
+    * I would like the website to render the server with updated info on completion of the form.
+    * I would like to be returned to the home-page upon deletion of a server
 
 ### View Servers
 * As a logged in user, I want to be able to view my joined servers so that I can see which ones I'm a part of.
@@ -81,9 +67,14 @@ Feature 2: Channels
 
 ### Create a Channel
 * As a server admin, I want to be able to create a channel so that I can organize conversations within a server.
+  * I would like to be able to enter channel details on a clearly laid out form.
+    * I would like the website to take me to the channel upon completion of the form.
 
 ### Edit and Delete a Channel
 * As a server admin, I want to be able to edit and delete my own channels so that I can manage them.
+  * I would like to be able to edit channel details on a clearly laid out form.
+    * I would like the website to render the channel with updated info on completion of the form.
+    * I would like to be returned to the home-page upon deletion of a server
 
 -----------------------
 
