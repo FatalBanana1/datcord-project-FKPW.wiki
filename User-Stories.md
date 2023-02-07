@@ -60,35 +60,57 @@ Feature 2: Channels
 
 ---------------------
 
-Feature 1: Servers
+## Servers
 
-1-Create a Server
-2-Read - Get all servers
-3-Read - Get server by id
-4-Update a server
-5-Delete a server
+### Create a Server
+* As a logged in user, I want to be able to create a server so that I can host conversations with others.
+
+### Edit and Delete a Server
+* As a Server Admin, I want to be able to edit and delete my own servers so that I can manage them.
+
+### View Servers
+* As a logged in user, I want to be able to view my joined servers so that I can see which ones I'm a part of.
+  * I also want to be able to view all servers that I can potentially join
+
 -----------------------
 
-## Servers
-- As a logged in user, I want to be able to create a server so that I can host conversations with others.
-- As a logged in user, I want to be able to edit and delete my own servers so that I can manage them.
-- As a logged in user, I want to be able to view my joined servers so that I can see which ones I'm a part of.
-
 ## Channels
-- As a server admin, I want to be able to create a channel so that I can organize conversations within a server.
-- As a server admin, I want to be able to edit and delete my own channels so that I can manage them.
-- As a server member, I want to be able to view server channels so that I can see what topics are being discussed.
+
+### View Channels
+* As a server member, I want to be able to view server channels so that I can see what topics are being discussed.
+
+### Create a Channel
+* As a server admin, I want to be able to create a channel so that I can organize conversations within a server.
+
+### Edit and Delete a Channel
+* As a server admin, I want to be able to edit and delete my own channels so that I can manage them.
+
+-----------------------
 
 ## Channel Messages
-- As a server member, I want to be able to send messages in a channel so that I can participate in conversations.
-- As a server member, I want to be able to view server channel messages so that I can stay up-to-date with discussions.
-- As a server admin, I want to be able to edit and delete all channel messages so that I can maintain order in the conversations.
-- As a server member, I want to be able to edit and delete my own channel message so that I can manage my contributions.
+
+### Read Channel Messages
+* As a server member, I want to be able to view server channel messages so that I can stay up-to-date with discussions.
+
+### Create Channel Messages
+* As a server member, I want to be able to send messages in a channel so that I can participate in conversations.
+
+### Edit and Delete Channel Messages
+* As a server admin, I want to be able to edit and delete all channel messages so that I can maintain order in the conversations.
+  * As a server member, I want to be able to edit and delete my own channel message so that I can manage my contributions.
+
+-----------------------
 
 ## Memberships
-- As a logged in user, I want to be able to join a server so that I can participate in conversations with others.
-- As a server member, I want to be able to view all server members so that I can see who I'm conversing with.
-- As a server admin, I want to be able to edit member roles and delete members so that I can manage the server.
-- As a server member, I want to be able to leave the server (delete membership) so that I can remove myself from the conversation.
+
+### View Memberships
+* As a server member, I want to be able to view all server members so that I can see who I'm conversing with.
+
+### Join Servers
+* As a logged in user, I want to be able to join a server so that I can participate in conversations with others.
+
+### Edit and Delete Memberships
+* As a server admin, I want to be able to edit member roles and delete members so that I can manage the server.
+  * As a server member, I want to be able to leave the server (delete membership) so that I can remove myself from the conversation.
 
 
