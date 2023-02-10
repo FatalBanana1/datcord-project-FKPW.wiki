@@ -11,6 +11,7 @@ users
 | username        | string    | not null                  |
 | hashed_password | string    | not null                  |
 | display_pic     | string    | not null                  |
+| theme           | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -33,7 +34,6 @@ channels
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | server_id   | integer   | not null, foreign key |
-| member_id   | integer   | not null, foreign key |
 | is_private  | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
