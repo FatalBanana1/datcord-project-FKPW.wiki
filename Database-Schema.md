@@ -1,6 +1,6 @@
 Database Schema for Datcord - Discord Clone:
 
-![Datcord Database Schema Image](https://i.ibb.co/D7rxKDc/datcord-schema.png)
+![Datcord Database Schema Image](https://media.discordapp.net/attachments/1072278458589261954/1073669372863856710/image.png)
 
 users
 
