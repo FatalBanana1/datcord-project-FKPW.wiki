@@ -1,6 +1,6 @@
 Database Schema for Datcord - Discord Clone:
 
-![Datcord Database Schema Image](https://media.discordapp.net/attachments/1072278458589261954/1073669372863856710/image.png)
+![Datcord Database Schema Image](https://cdn.discordapp.com/attachments/1072278458589261954/1073683270484631622/image.png)
 
 users
 
@@ -34,6 +34,7 @@ channels
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | server_id   | integer   | not null, foreign key |
+| category    | boolean   | not null              |
 | is_private  | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
