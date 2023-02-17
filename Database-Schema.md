@@ -1,6 +1,6 @@
 Database Schema for Datcord - Discord Clone:
 
-![Datcord Database Schema Image](https://cdn.discordapp.com/attachments/1072278458589261954/1073683270484631622/image.png)
+![Datcord Database Schema Image](https://cdn.discordapp.com/attachments/1072278458589261954/1076250406885265528/image.png)
 
 users
 
@@ -62,13 +62,14 @@ channel_messages
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-dm_channels
+friendships
 
 | column_name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
-| person1_id  | integer   | not null              |
-| person2_id  | integer   | not null              |
+| sender_id   | integer   | not null              |
+| friend_id   | integer   | not null              |
+| role        | string    | not null              |
 
 direct_messages
 
@@ -76,7 +77,7 @@ direct_messages
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | sender_id   | integer   | not null, foreign key |
-| dm_id       | integer   | not null, foreign key |
+| friend_id   | integer   | not null, foreign key |
 | message     | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
